@@ -1,4 +1,4 @@
-# 📊 Indian Options Chain Dashboard - Setup & Usage Guide
+# 📊 NSE Options Chain Analysis Dashboard
 
 ## Overview
 
